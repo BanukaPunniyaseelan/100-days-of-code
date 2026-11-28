@@ -85,3 +85,11 @@
 - **Learned:** I learned that `[::-1]` reverses a string, `.lower()` makes text lowercase, and `.replace(" ", "")` removes spaces before comparison.
 - **Stuck on:** At first, `Madam` did not work because uppercase and lowercase letters were different. I fixed it by converting the text to lowercase before comparing it.
 - **Tomorrow:** Reusable Calculator.
+
+## Day 12 | 2026.11.27
+
+- **Goal:** Learn functions, parameters, `return`, and organizing code into reusable blocks.
+- **Done:** Built Day12_reusable_calculator.
+- **Learned:** `def` creates a function, parameters accept values, and `return` sends a result back to the part of the program that called the function.
+- **Stuck on:** I initially printed results inside every function. I learned that returning a value is better because the main program can decide how to display it.
+- **Tomorrow:** Rock, Paper, Scissors.
