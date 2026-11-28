@@ -6,7 +6,7 @@ I am learning Python and AI by coding for at least 1 hour every day for 100 days
 100 days is a period for me to understand my own stability, and to establish my growth.
 
 ## Start date
-13 November 2026
+📅13 November 2026📅
 
 ## The rules
 - Code at least 1 hour a day
