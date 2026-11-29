@@ -94,10 +94,18 @@
 - **Stuck on:** I initially printed results inside every function. I learned that returning a value is better because the main program can decide how to display it.
 - **Tomorrow:** Rock, Paper, Scissors.
 
-## Day 13 | 2026.11.18
+## Day 13 | 2026.11.28
 
 - **Goal:** Learn `random.choice()`, lists, `while` loops, and combined conditions.
 - **Done:** Built Day13_rock_paper_scissors.
 - **Learned:** I learned that `random.choice()` selects one random item from a list. I also learned how to use `or` to check several winning conditions.
 - **Stuck on:** I initially forgot to convert the user’s input to lowercase, so `Rock` was treated as invalid. I fixed it with `.lower().strip()`.
 - **Tomorrow:** Simple Quiz Game.
+
+## Day 14 | 2026.11.29
+
+- **Goal:** Learn functions, dictionaries, lists, scoring, and user-input validation.
+- **Done:** Built Day114_simple_quiz_game.
+- **Learned:** I learned that a function can return `True` or `False`, and that dictionaries are useful for grouping related information such as a question, options, and answer.
+- **Stuck on:** I initially compared the user’s answer directly with the correct answer, but lowercase input caused a problem. I fixed it using `.upper().strip()`.
+- **Tomorrow:** Number Analyzer.
