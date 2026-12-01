@@ -109,3 +109,11 @@
 - **Learned:** I learned that a function can return `True` or `False`, and that dictionaries are useful for grouping related information such as a question, options, and answer.
 - **Stuck on:** I initially compared the user’s answer directly with the correct answer, but lowercase input caused a problem. I fixed it using `.upper().strip()`.
 - **Tomorrow:** Number Analyzer.
+
+## Day 15 | 2026.11.30
+
+- **Goal:** Learn list comprehensions, filtering, transforming lists, and basic statistics.
+- **Done:** Built Day15_number_analyzer.
+- **Learned:** I learned that a list comprehension can create a new list in one line. For example, `[number * 2 for number in numbers]` doubles every value.
+- **Stuck on:** I initially used `=` instead of `==` when checking even numbers. I learned that `==` compares values, while `=` assigns a value.
+- **Tomorrow:** Student Grade System
