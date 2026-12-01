@@ -117,3 +117,11 @@
 - **Learned:** I learned that a list comprehension can create a new list in one line. For example, `[number * 2 for number in numbers]` doubles every value.
 - **Stuck on:** I initially used `=` instead of `==` when checking even numbers. I learned that `==` compares values, while `=` assigns a value.
 - **Tomorrow:** Student Grade System
+
+## Day 16 | 2026.12.01
+
+- **Goal:** Learn functions, parameters, `return`, input validation, lists, and conditions.
+- **Done:** Built Day16_student_grade_system.
+- **Learned:** I learned how to create reusable functions with `def`, return values with `return`, and validate user input before adding it to a list.
+- **Stuck on:** I initially allowed scores above 100. I fixed this by checking both `score.isdigit()` and whether the score was between 0 and 100.
+- **Tomorrow:** Student Records.
