@@ -133,3 +133,11 @@
 - **Learned:** I learned how to use a dictionary as a small database. Each book ID is a key, and its title, author, and availability are stored in a nested dictionary.
 - **Stuck on:** I initially allowed a user to borrow a book that was already borrowed. I fixed this by checking `books[book_id]["available"]` before changing it.
 - **Tomorrow:** Bank Account Manager
+
+## Day 18 | 2026.12.03
+
+- **Goal:** Learn dictionaries, functions, menu loops, input validation, and updating stored data.
+- **Done:** Built Day18_bank_account_manager.
+- **Learned:** I learned how to update a dictionary value using `account["balance"] += amount` and how to store transaction history in a list.
+- **Stuck on:** I initially allowed withdrawals larger than the balance. I fixed this by checking whether the amount was greater than the current balance.
+- **Tomorrow:** Expense Tracker CLI.
