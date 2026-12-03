@@ -124,4 +124,12 @@
 - **Done:** Built Day16_student_grade_system.
 - **Learned:** I learned how to create reusable functions with `def`, return values with `return`, and validate user input before adding it to a list.
 - **Stuck on:** I initially allowed scores above 100. I fixed this by checking both `score.isdigit()` and whether the score was between 0 and 100.
-- **Tomorrow:** Student Records.
+- **Tomorrow:** Library Book Manager.
+
+## Day 17 | 2026.12.02
+
+- **Goal:** Learn dictionaries, functions, menus, `while` loops, and changing stored data.
+- **Done:** Built Day17_library_book_manager
+- **Learned:** I learned how to use a dictionary as a small database. Each book ID is a key, and its title, author, and availability are stored in a nested dictionary.
+- **Stuck on:** I initially allowed a user to borrow a book that was already borrowed. I fixed this by checking `books[book_id]["available"]` before changing it.
+- **Tomorrow:** Bank Account Manager
